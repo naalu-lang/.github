@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Naalu: a unit-safe programming language for engineering and scientific calculation</title>
+<desc id="d">The .Na logo draws itself, then a bearing capacity formula is typed and passes the unit check with the result in kPa.</desc>
+<style>
+.s{fill:none;stroke:#0A0A0A;stroke-width:46;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-out forwards}
+.f{opacity:0;animation:fade .6s ease-out forwards}
+.k{opacity:0;animation:fade .01s linear forwards}
+.sans{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+.tick{fill:none;stroke:#DFFF00;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .35s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.s,.tick{animation:none;stroke-dashoffset:0}.f,.k{animation:none;opacity:1}}
+</style>
+<rect width="1200" height="400" rx="28" fill="#DFFF00"/>
+<g transform="translate(62,60) scale(0.55)">
+  <circle class="f" cx="62" cy="340" r="26" fill="#0A0A0A" style="animation-delay:.1s;animation-duration:.3s"/>
+  <polyline class="s" pathLength="1" points="124,340 124,170 248,340 248,170" style="animation-delay:.35s"/>
+  <circle class="s" pathLength="1" cx="382" cy="284" r="56" transform="rotate(-90 382 284)" style="animation-delay:1.05s;animation-duration:.6s"/>
+  <path class="s" pathLength="1" d="M438 228 V340" style="animation-delay:1.55s;animation-duration:.3s"/>
+</g>
+<text class="sans f" x="384" y="146" font-size="88" font-weight="800" fill="#0A0A0A" style="animation-delay:.7s">Naalu</text>
+<text class="sans f" x="386" y="196" font-size="27" font-weight="600" fill="#0A0A0A" style="animation-delay:1.1s">Unit-safe calculation, compiled to native code.</text>
+<g class="f" style="animation-delay:1.6s"><rect x="384" y="232" width="752" height="108" rx="14" fill="#0A0A0A"/></g>
+<text class="mono" x="412" y="278" font-size="23" fill="#FFFFFF" xml:space="preserve"><tspan class="k" style="animation-delay:2.100s">c</tspan><tspan class="k" style="animation-delay:2.145s">*</tspan><tspan class="k" style="animation-delay:2.190s">N</tspan><tspan class="k" style="animation-delay:2.235s">c</tspan><tspan class="k" style="animation-delay:2.280s">&#160;</tspan><tspan class="k" style="animation-delay:2.325s">+</tspan><tspan class="k" style="animation-delay:2.370s">&#160;</tspan><tspan class="k" style="animation-delay:2.415s">g</tspan><tspan class="k" style="animation-delay:2.460s">a</tspan><tspan class="k" style="animation-delay:2.505s">m</tspan><tspan class="k" style="animation-delay:2.550s">m</tspan><tspan class="k" style="animation-delay:2.595s">a</tspan><tspan class="k" style="animation-delay:2.640s">*</tspan><tspan class="k" style="animation-delay:2.685s">D</tspan><tspan class="k" style="animation-delay:2.730s">f</tspan><tspan class="k" style="animation-delay:2.775s">*</tspan><tspan class="k" style="animation-delay:2.820s">N</tspan><tspan class="k" style="animation-delay:2.865s">q</tspan><tspan class="k" style="animation-delay:2.910s">&#160;</tspan><tspan class="k" style="animation-delay:2.955s">+</tspan><tspan class="k" style="animation-delay:3.000s">&#160;</tspan><tspan class="k" style="animation-delay:3.045s">0</tspan><tspan class="k" style="animation-delay:3.090s">.</tspan><tspan class="k" style="animation-delay:3.135s">5</tspan><tspan class="k" style="animation-delay:3.180s">*</tspan><tspan class="k" style="animation-delay:3.225s">g</tspan><tspan class="k" style="animation-delay:3.270s">a</tspan><tspan class="k" style="animation-delay:3.315s">m</tspan><tspan class="k" style="animation-delay:3.360s">m</tspan><tspan class="k" style="animation-delay:3.405s">a</tspan><tspan class="k" style="animation-delay:3.450s">*</tspan><tspan class="k" style="animation-delay:3.495s">B</tspan><tspan class="k" style="animation-delay:3.540s">*</tspan><tspan class="k" style="animation-delay:3.585s">N</tspan><tspan class="k" style="animation-delay:3.630s">g</tspan></text>
+<path class="tick" pathLength="1" d="M414 311 l8 8 l15 -17" style="animation-delay:3.97s"/>
+<text class="mono f" x="450" y="320" font-size="21" fill="#DFFF00" style="animation-delay:4.22s">units check passed: result in kPa</text>
+</svg>
