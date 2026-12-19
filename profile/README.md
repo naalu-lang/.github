@@ -53,7 +53,3 @@ Naalu is an early prototype (v0.2). The compiler is a single Python file that pr
 4. **Own back end.** Native code with no C compiler needed, plus automatic use of all processor cores.
 5. **Packages.** A package manager, a registry and a small core library, so anyone can publish packages for their own field.
 6. **Reach.** A browser playground, editor support and a bridge to Python.
-
-## About the name
-
-Naalu is named after Nalu, a much-loved dog.
