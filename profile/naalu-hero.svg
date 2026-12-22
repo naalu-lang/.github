@@ -1,28 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-<title id="t">Naalu: a unit-safe programming language for engineering and scientific calculation</title>
-<desc id="d">The .Na logo draws itself, then a bearing capacity formula is typed and passes the unit check with the result in kPa.</desc>
-<style>
-.s{fill:none;stroke:#0A0A0A;stroke-width:46;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-out forwards}
-.f{opacity:0;animation:fade .6s ease-out forwards}
-.k{opacity:0;animation:fade .01s linear forwards}
-.sans{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
-.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
-.tick{fill:none;stroke:#DFFF00;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .35s ease-out forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes fade{to{opacity:1}}
-@media (prefers-reduced-motion:reduce){.s,.tick{animation:none;stroke-dashoffset:0}.f,.k{animation:none;opacity:1}}
-</style>
-<rect width="1200" height="400" rx="28" fill="#DFFF00"/>
-<g transform="translate(62,60) scale(0.55)">
-  <circle class="f" cx="62" cy="340" r="26" fill="#0A0A0A" style="animation-delay:.1s;animation-duration:.3s"/>
-  <polyline class="s" pathLength="1" points="124,340 124,170 248,340 248,170" style="animation-delay:.35s"/>
-  <circle class="s" pathLength="1" cx="382" cy="284" r="56" transform="rotate(-90 382 284)" style="animation-delay:1.05s;animation-duration:.6s"/>
-  <path class="s" pathLength="1" d="M438 228 V340" style="animation-delay:1.55s;animation-duration:.3s"/>
-</g>
-<text class="sans f" x="384" y="146" font-size="88" font-weight="800" fill="#0A0A0A" style="animation-delay:.7s">Naalu</text>
-<text class="sans f" x="386" y="196" font-size="27" font-weight="600" fill="#0A0A0A" style="animation-delay:1.1s">Unit-safe calculation, compiled to native code.</text>
-<g class="f" style="animation-delay:1.6s"><rect x="384" y="232" width="752" height="108" rx="14" fill="#0A0A0A"/></g>
-<text class="mono" x="412" y="278" font-size="23" fill="#FFFFFF" xml:space="preserve"><tspan class="k" style="animation-delay:2.100s">c</tspan><tspan class="k" style="animation-delay:2.145s">*</tspan><tspan class="k" style="animation-delay:2.190s">N</tspan><tspan class="k" style="animation-delay:2.235s">c</tspan><tspan class="k" style="animation-delay:2.280s">&#160;</tspan><tspan class="k" style="animation-delay:2.325s">+</tspan><tspan class="k" style="animation-delay:2.370s">&#160;</tspan><tspan class="k" style="animation-delay:2.415s">g</tspan><tspan class="k" style="animation-delay:2.460s">a</tspan><tspan class="k" style="animation-delay:2.505s">m</tspan><tspan class="k" style="animation-delay:2.550s">m</tspan><tspan class="k" style="animation-delay:2.595s">a</tspan><tspan class="k" style="animation-delay:2.640s">*</tspan><tspan class="k" style="animation-delay:2.685s">D</tspan><tspan class="k" style="animation-delay:2.730s">f</tspan><tspan class="k" style="animation-delay:2.775s">*</tspan><tspan class="k" style="animation-delay:2.820s">N</tspan><tspan class="k" style="animation-delay:2.865s">q</tspan><tspan class="k" style="animation-delay:2.910s">&#160;</tspan><tspan class="k" style="animation-delay:2.955s">+</tspan><tspan class="k" style="animation-delay:3.000s">&#160;</tspan><tspan class="k" style="animation-delay:3.045s">0</tspan><tspan class="k" style="animation-delay:3.090s">.</tspan><tspan class="k" style="animation-delay:3.135s">5</tspan><tspan class="k" style="animation-delay:3.180s">*</tspan><tspan class="k" style="animation-delay:3.225s">g</tspan><tspan class="k" style="animation-delay:3.270s">a</tspan><tspan class="k" style="animation-delay:3.315s">m</tspan><tspan class="k" style="animation-delay:3.360s">m</tspan><tspan class="k" style="animation-delay:3.405s">a</tspan><tspan class="k" style="animation-delay:3.450s">*</tspan><tspan class="k" style="animation-delay:3.495s">B</tspan><tspan class="k" style="animation-delay:3.540s">*</tspan><tspan class="k" style="animation-delay:3.585s">N</tspan><tspan class="k" style="animation-delay:3.630s">g</tspan></text>
-<path class="tick" pathLength="1" d="M414 311 l8 8 l15 -17" style="animation-delay:3.97s"/>
-<text class="mono f" x="450" y="320" font-size="21" fill="#DFFF00" style="animation-delay:4.22s">units check passed: result in kPa</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-labelledby="title desc">
+  <title id="title">Naalu · Public preview coming soon</title>
+  <desc id="desc">A lime waveform with a measured distance of 50 centimetres between two crests.</desc>
+  <defs>
+    <radialGradient id="light" cx="73%" cy="60%" r="55%">
+      <stop stop-color="#202912"/>
+      <stop offset="1" stop-color="#0e1012"/>
+    </radialGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#dfff00" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#dfff00"/>
+      <stop offset=".86" stop-color="#dfff00"/>
+      <stop offset="1" stop-color="#dfff00" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".4" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity=".65"/>
+    </linearGradient>
+    <mask id="graph"><rect x="402" width="800" height="332" fill="url(#fade)"/></mask>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="40" height="40" x="14" y="24">
+      <path d="M0 40V0H40" fill="none" stroke="#ecffb6" stroke-opacity=".12"/>
+      <circle r="1.7" fill="#ecffb6" fill-opacity=".35"/>
+    </pattern>
+    <pattern id="ticks" patternUnits="userSpaceOnUse" width="10" height="10" x="14" y="179">
+      <path d="M0 2V8" stroke="#e4ecce" stroke-opacity=".52" stroke-width="1.7"/>
+    </pattern>
+    <path id="wave" d="M454 184 C484 234 504 268 534 268 S584 234 614 184 S664 100 694 100 S744 134 774 184 S824 268 854 268 S904 234 934 184 S984 100 1014 100 S1064 134 1094 184 S1144 268 1174 268 S1224 234 1254 184"/>
+    <clipPath id="frame"><rect width="1200" height="332" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="332" fill="url(#light)"/>
+    <g mask="url(#graph)">
+      <rect x="402" width="798" height="332" fill="url(#grid)"/>
+      <path d="M430 184H1200" stroke="#cdd8b4" opacity=".48"/>
+      <rect x="430" y="179" width="770" height="10" fill="url(#ticks)"/>
+      <g stroke="#deff32" fill="none" stroke-width="1.5">
+        <use href="#wave" transform="translate(0 46) scale(1 .75)" opacity=".27"/>
+        <use href="#wave" transform="translate(0 92) scale(1 .5)" opacity=".18"/>
+        <use href="#wave" transform="translate(0 138) scale(1 .25)" opacity=".13"/>
+      </g>
+    </g>
+    <g fill="none" stroke="url(#signal)">
+      <use href="#wave" opacity=".07" stroke-width="19"/>
+      <use href="#wave" stroke-width="5"/>
+    </g>
+    <g stroke="#dfff00" stroke-width="1.6" fill="none">
+      <path d="M694 43V88 M1014 43V88 M694 55H775 M933 55H1014"/>
+      <path d="M705 49L694 55L705 61 M1003 49L1014 55L1003 61"/>
+      <path d="M694 105V184 M1014 105V184" stroke-dasharray="4 6" opacity=".5"/>
+      <g fill="#11140e" stroke-width="4">
+        <circle cx="694" cy="100" r="8"/><circle cx="1014" cy="100" r="8"/>
+      </g>
+    </g>
+    <text x="854" y="63" font-size="25" font-family="Consolas,monospace" text-anchor="middle" fill="#eff5de">λ = 50 cm</text>
+    <g transform="translate(64 88) scale(.203125)">
+      <rect width="512" height="512" rx="100" fill="#DFFF00"/>
+      <circle cx="62" cy="340" r="26" fill="#0A0A0A"/>
+      <g fill="none" stroke="#0A0A0A" stroke-width="46" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="124,340 124,170 248,340 248,170"/>
+        <circle cx="382" cy="284" r="56"/><path d="M438 228 V340"/>
+      </g>
+    </g>
+    <text x="194" y="177" font-family="Arial,Helvetica,sans-serif" font-size="105" font-weight="700" letter-spacing="-5" fill="#fafbf7">Naalu</text>
+    <circle cx="73" cy="238" r="7" fill="#dfff00"/>
+    <text x="96" y="248" fill="#e5e9da" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="27" letter-spacing="3.4">COMING SOON</text>
+  </g>
 </svg>
